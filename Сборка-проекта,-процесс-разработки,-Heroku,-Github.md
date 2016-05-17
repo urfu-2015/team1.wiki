@@ -7,4 +7,4 @@ http://urfu2016-team1.herokuapp.com/.
 ## Статический контент
 Для хранения скриптов и стилей мы используем CDN платформу **Surge** (http://surge.sh). Чтобы с ней работать, нужен пакет `surge` для Node JS.  
 
-Загружаем файлы туда при помощи команды `npm run deploy`. При этом webpack соберет бандлы в папку `/public` с использованием конфигурации из `webpack.config.js`, а surge загрузит содержимое этой папки на http://urfu2016team1.surge.sh.  
+Загружаем файлы туда при помощи команды `npm run deploy`. Webpack соберет бандлы в папку `/public` с использованием конфигурации из `webpack.config.js`, а surge загрузит содержимое этой папки на http://urfu2016team1.surge.sh.  
